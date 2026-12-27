@@ -23,7 +23,7 @@ a{color:var(--green2)}
 .wordmark span{display:block;font-size:.42em;letter-spacing:.5em;color:var(--pink)}
 .tagline{font-family:var(--disp);font-style:italic;color:var(--pink);margin:10px 0 14px}
 .lede{max-width:640px;margin:0 auto 22px;color:#e9e2d2}
-.band .lede{color:#5c6a60}
+.band .lede{color:#5c6a60;margin-left:0;margin-right:auto}
 .band{padding:46px 18px}
 .band.first{padding-top:38px}
 .band.alt{background:var(--sand)}
