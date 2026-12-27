@@ -1,0 +1,88 @@
+{
+ "slug": "plantology-cafe-oceanside",
+ "biz": "Plantology Caf\u00e9",
+ "detail_name": "Plantology (Facebook Page, 459 followers, Coffee shop)",
+ "matched_name": "Plantology Caf\u00e9",
+ "matched_addr": "913 S Coast Highway, Oceanside, CA 92054",
+ "fid": null,
+ "source": "facebook-page",
+ "source_url": "https://www.facebook.com/profile.php?id=100069840644602&sk=photos",
+ "harvested": "2026-12-27T11:26:32-0800",
+ "count": 9,
+ "photos": [
+  {
+   "file": "fb-01.jpg",
+   "bytes": 39555,
+   "w": 414,
+   "h": 414,
+   "sha256": "1ce53a03009fca19",
+   "alt": "Plantology Caf\u00e9 storefront on South Coast Highway \u2014 coral walls, hummingbird-and-foliage mural, and the painted 'Rooted in Oceanside' sign"
+  },
+  {
+   "file": "fb-02.jpg",
+   "bytes": 148712,
+   "w": 750,
+   "h": 1000,
+   "sha256": "1493874036869dbd",
+   "alt": "Hands toasting outside Plantology Caf\u00e9 with kraft coffee cups and small potted plants"
+  },
+  {
+   "file": "fb-05.jpg",
+   "bytes": 32483,
+   "w": 414,
+   "h": 414,
+   "sha256": "1138a0fac5ff0c09",
+   "alt": "Inside Plantology Caf\u00e9 \u2014 hanging and potted plants everywhere, seats for a slow coffee"
+  },
+  {
+   "file": "fb-09.jpg",
+   "bytes": 32580,
+   "w": 414,
+   "h": 414,
+   "sha256": "3a02cdabd8a3caf6",
+   "alt": "Plants-for-sale board inside Plantology Caf\u00e9 with a coffee in hand"
+  },
+  {
+   "file": "fb-03.jpg",
+   "bytes": 25661,
+   "w": 414,
+   "h": 414,
+   "sha256": "bd875694844ea700",
+   "alt": "Espresso station close-up: stainless pitchers, group heads, and a fresh shot pulling"
+  },
+  {
+   "file": "fb-04.jpg",
+   "bytes": 18374,
+   "w": 414,
+   "h": 414,
+   "sha256": "43792baffc7c3a26",
+   "alt": "Customer with a Plantology coffee cup and a glazed donut against the brick wall"
+  },
+  {
+   "file": "fb-06.jpg",
+   "bytes": 24714,
+   "w": 414,
+   "h": 414,
+   "sha256": "560ff5576a51f951",
+   "alt": "Two regulars forming a heart by hand against the newspaper-pattern wall"
+  },
+  {
+   "file": "fb-07.jpg",
+   "bytes": 21704,
+   "w": 414,
+   "h": 414,
+   "sha256": "1980385c45c9cd7a",
+   "alt": "Portrait of a regular in sunglasses beside the storefront balloon"
+  },
+  {
+   "file": "fb-08.jpg",
+   "bytes": 33638,
+   "w": 414,
+   "h": 414,
+   "sha256": "1d246dde768a5c57",
+   "alt": "Guest in the coral doorway under the hummingbird mural, 'Rooted in Oceanside' sign in front"
+  }
+ ],
+ "photos_available_on_listing": 46,
+ "note": "GBP harvest NOMATCH (thin listing shell, city gate unpassable \u2014 no addr/region in search window); FB Page album harvested via browser lane per backbone-farmhouse precedent. Vision-verified 2026-12-27: all signage reads PLANTOLOGY CAFE / 'Rooted in Oceanside', zero foreign-business photos. First four = gallery picks (exterior+sign, coffee+plants toast, plant interior, plants+drink). fb-02 recompressed 1536x2048->750x1000 to meet the 150KB gallery ceiling."
+}

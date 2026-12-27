@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plantology-cafe-oceanside-demo.up.railway.app/sitemap.xml
